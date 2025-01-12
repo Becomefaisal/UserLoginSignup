@@ -1,0 +1,14 @@
+{
+  "name": "userloginsignup",
+  "version": "1.0.0",
+  "description": "simple login page",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Faisal sajjad",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

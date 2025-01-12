@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+}
+
+#Container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+#Ui-box, #Image {
+    width: 50vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Ui-box {
+    flex-direction: column;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.loginContainer {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+    height: 50%;
+}
+
+form{
+    width: 100%;
+}
+.loginContainer form label,
+.loginContainer form input,
+.loginContainer form button {
+    width: 100%;
+    margin-bottom: 10px;
+}
+#Image {
+    overflow: hidden;
+    border-radius:  25px 0px 0px 25px;
+}
+
+#Image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h4{
+    position: relative; 
+    top: -10%;
+}
