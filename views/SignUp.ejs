@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="Container">
+     <div id="Ui-box">
+        <div class="loginContainer">
+            <h2>Welcome!</h2>
+            <h4>Enter your credentials to access your account</h4>
+            <form action="/SignUp" method="POST">
+                <div class="email">
+                    <label for="Email">Email Address</label><br>
+                    <input type="text" name="username" placeholder="Enter your Email" id="Email" required>
+                </div>
+                <div class="password">
+                    <br><label for="Password">Password</label>
+                    <br><input id="Password" type="password" name="password" placeholder="Password" required>
+                </div>
+                <button type="submit" id="loginBtn">SignUp</button>
+            </form>
+        </div>
+    </div>
+    <div id="Image">
+        <img src="/Assets/background.jpg" alt="background" id="background">
+    </div>
+</div>
+</body>
+</html>
